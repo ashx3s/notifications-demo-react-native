@@ -146,10 +146,10 @@ When the build completes, open the supplied EAS build link on your Android devic
 
 Implementation examples in this project were adapted for instructional use from **Code with Beto's Expo Push Notifications Demo App**:
 
-https://github.com/betomoedano/expo-notifications-app
+[Beto Expo Push Code Demo](https://github.com/betomoedano/expo-notifications-app)
 
 Additional reference:
 
-- Expo Push Notifications documentation: https://docs.expo.dev/push-notifications/push-notifications-setup/
+- [Expo Push Notifications documentation](https://docs.expo.dev/push-notifications/push-notifications-setup/)
 
 The original Code with Beto project provides a broader demonstration of Expo notification permissions, tokens, receiving notifications, background notification handling, and notification behavior.
