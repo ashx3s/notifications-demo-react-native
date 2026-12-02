@@ -2,6 +2,7 @@
   "expo": {
     "name": "notifications-demo-react-native",
     "slug": "notifications-demo-react-native",
+    "scheme": "pushdemo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,10 +17,19 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "package": "dev.expo.notificationsdemo",
+      "googleServicesFile": "./google-services.json",
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2f8d4282-16bd-4fac-a247-1d80fd803c86"
+      }
+    },
+    "owner": "ashx3s",
+    "plugins": ["expo-router", "expo-status-bar"]
   }
 }
